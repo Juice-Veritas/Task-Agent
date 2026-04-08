@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  font-family: Inter, Segoe UI, system-ui, -apple-system, sans-serif;
+}
+
+.panel {
+  @apply bg-panel border border-border rounded-xl p-4 shadow-lg shadow-black/20;
+}
+
+.button-primary {
+  @apply px-3 py-2 rounded-lg bg-accent text-bg font-medium hover:opacity-90 transition;
+}
+
+.button-secondary {
+  @apply px-3 py-2 rounded-lg border border-border text-text hover:bg-white/5 transition;
+}
